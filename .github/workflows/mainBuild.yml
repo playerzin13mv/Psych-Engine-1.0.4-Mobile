@@ -32,7 +32,13 @@ jobs:
         run: |
           chmod +x ./setup/mobile.sh
           sh ./setup/mobile.sh
-          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
+          mkdir -p $HOME/hxcpp-src && cd $HOME/hxcpp-src
+          git init -q
+          git fetch --depth 1 https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
+          git checkout -q FETCH_HEAD
+          git submodule update --init --recursive
+          cd "$GITHUB_WORKSPACE"
+          haxelib dev hxcpp $HOME/hxcpp-src
           haxelib run lime rebuild hxcpp --quiet
 
       - name: Configure Android
