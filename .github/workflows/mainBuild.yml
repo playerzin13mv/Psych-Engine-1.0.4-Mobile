@@ -32,7 +32,7 @@ jobs:
         run: |
           chmod +x ./setup/mobile.sh
           sh ./setup/mobile.sh
-          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 5932340d095a7eea8635fe4d1355f1c0efd0b3c2
+          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
           haxelib run lime rebuild hxcpp --quiet
 
       - name: Configure Android
@@ -71,7 +71,7 @@ jobs:
         run: |
          chmod +x ./setup/mobile.sh
          sh ./setup/mobile.sh
-         haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 5932340d095a7eea8635fe4d1355f1c0efd0b3c2
+         haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
          haxelib remove lime
          haxelib git lime https://github.com/DeveloperPorting-Stuff/LimeFunkinCrew main --quiet
          haxelib run lime rebuild hxcpp
@@ -117,7 +117,7 @@ jobs:
           sudo apt-get install libvlc-dev
           sudo apt-get install libvlccore-dev
           haxelib setup ~/haxelib
-          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 5932340d095a7eea8635fe4d1355f1c0efd0b3c2
+          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
           chmod +x ./setup/unix.sh
           sh ./setup/unix.sh
           haxelib run lime rebuild hxcpp --quiet
@@ -146,7 +146,7 @@ jobs:
       - name: Install Haxelib
         run: |
           haxelib setup C:/haxelib
-          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 5932340d095a7eea8635fe4d1355f1c0efd0b3c2
+          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
           .\"setup/windows.bat"
           haxelib run lime rebuild hxcpp --quiet
         shell: cmd
@@ -175,7 +175,7 @@ jobs:
       - name: Install Haxelib
         run: |
           haxelib setup ~/haxelib
-          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 5932340d095a7eea8635fe4d1355f1c0efd0b3c2
+          haxelib git hxcpp https://github.com/FunkinCrew/hxcpp 0376e9b19af9a4d91f9d9afc131a358467856a10
           chmod +x ./setup/unix.sh
           sh ./setup/unix.sh
           haxelib remove lime
